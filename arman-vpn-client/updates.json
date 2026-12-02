@@ -28,7 +28,7 @@
   "platforms": {
     "android": {
       "stable": {
-        "version": "1.0.21",
+        "version": "1.0.20",
         "mandatory": false,
         "downloads": {
           "universal": {
@@ -46,7 +46,7 @@
         }
       },
       "latest": {
-        "version": "1.0.21",
+        "version": "1.0.20",
         "mandatory": false,
         "downloads": {
           "universal": {
