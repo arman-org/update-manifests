@@ -126,10 +126,11 @@
   "warp": {
     "sni": [
       "android.chat.openai.com",
-      "chat.openai.com",
-      "www.chatgpt.com",
       "openai.com",
-      "chatgpt.com"
+      "chatgpt.com",
+      "grok.com",
+      "nodejs.org",
+      "hubspot.com"
     ]
   },
   "announcements": [
